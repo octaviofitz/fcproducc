@@ -499,7 +499,7 @@ function M42() {
                     <li><strong>50K: $273.000 a pagar en tres cuotas por transferencia bancaria. Una al inscribirse ($91.000), la otra a los 30 días ($91.000) y la tercera a los 60 días ($91.000)</strong></li>
                     <li><strong>42K: $243.000 a pagar en tres cuotas por transferencia bancaria. Una al inscribirse ($81.000), la otra a los 30 días ($81.000) y la tercera a los 60 días ($81.000)</strong></li>
                     <li><strong>34K: $210.000 a pagar en tres cuotas por transferencia bancaria. Una al inscribirse ($70.000), la otra a los 30 días ($70.000) y la tercera a los 60 días ($70.000)</strong></li>
-                    <li><strong>25K: $189.000 a pagar en tres cuotas por transferencia bancaria. Una al inscribirse ($73.000), la otra a los 30 días ($73.000) y la tercera a los 60 días ($73.000)</strong></li>
+                    <li><strong>25K: $189.000 a pagar en tres cuotas por transferencia bancaria. Una al inscribirse ($63.000), la otra a los 30 días ($63.000) y la tercera a los 60 días ($63.000)</strong></li>
                     <li><strong>15K: $159.000 a pagar en tres cuotas por transferencia bancaria. Una al inscribirse ($53.000), la otra a los 30 días ($53.000) y la tercera a los 60 días ($53.000)</strong></li>
                     <li><strong>10K: $135.000 a pagar en tres cuotas por transferencia bancaria. Una al inscribirse ($45.000), la otra a los 30 días ($45.000) y la tercera a los 60 días ($45.000)</strong></li>
                     <li><strong>KIDS 3K (de 10 a 15 años): $25.000 pago total al inscribirse por transferencia bancaria.</strong></li>
