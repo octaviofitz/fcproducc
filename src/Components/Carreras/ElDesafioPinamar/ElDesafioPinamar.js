@@ -53,7 +53,7 @@ function ElDesafioPinamar() {
               <p className='descripcion'>Pinamar siempre tuvo carreras, pero ninguna como ésta. El domingo 9 de agosto tenés una nueva cita con FC Producciones en la costa atlántica con distancias de 25K, 15k, 10K y KIDS.  
               </p>
               <p className='descripcion'>Partiendo desde el Centro Comercial Pinamar Norte, con el DESAFÍO PINAMAR 3° EDICIÓN vivirás un recorrido realmente soñado y diferente, en donde conocerás la ciudad desde otro lado: bosques, médanos, mar y muuuucha, pero mucha arena.</p>
-              {/* <p className='descripcion'><mark className='mark'><b>Inscripciones abiertas. Aquí abajo toda la información.</b></mark></p>    */}
+               <p className='descripcion'><mark className='mark'><b>ATENCIÓN: Apertura de inscripciones: lunes 28 de diciembre - 13hs.</b></mark></p>   
               <ul className='redes'>
               
                 <li><Link to='https://www.instagram.com/desafiocrosstrail/' target='_blank' rel="noopener noreferrer"> <i className="fab fa-instagram"></i></Link></li>
@@ -111,7 +111,8 @@ function ElDesafioPinamar() {
 
           <h4><mark className='mark'>DATOS GENERALES</mark></h4>
           <p><strong>Carrera:</strong> El Desafío Pinamar</p>
-          <p><strong>Fecha:</strong> 9 de agosto 2026</p>
+          <p><strong>Fecha:</strong> 25 de julio 2027</p>
+          <p><mark className='mark'><b>ATENCIÓN: Apertura de inscripciones: lunes 28 de diciembre - 13hs.</b></mark></p>   
           <p><strong>Lugar:</strong> Centro Comercial Pinamar Norte, Pinamar, Buenos Aires. <a href='#comoLlegar' style={{color: '#ffcc19', fontWeight: 700}}>Ver Ubicación</a></p>
           <p><strong>Distancias:</strong> 25K, 15K, 10K y KIDS.</p>
           <p><strong>Modalidad:</strong> Individual</p>
@@ -136,7 +137,7 @@ function ElDesafioPinamar() {
                     <li>56 a 65 años</li>
                     <li>66 años en adelante*</li>
                 </ul>
-          <p>Las edades serán computadas al 09/08/2026</p>
+          <p>Las edades serán computadas al 25/07/2027</p>
           <p>Las categorías pueden modificarse en el caso de que se inscriba un grupo grande de corredores en la modalidad o no alcance a llegar a la cantidad necesaria.</p>
           <p>*La edad para poder correr el Desafío Pinamar es a partir de los 16 años.</p>
           <p>*Los menores de 18 años tendrán que llevar una autorización firmada por los padres para poder correr. De lo contrario, no podrán participar.</p>
@@ -149,12 +150,12 @@ function ElDesafioPinamar() {
           <h3>LARGADA: LUGAR Y HORARIOS</h3>
 
           <h4><mark className='mark'>25, 15 y 10K</mark></h4>
-          <p><strong>- DÍA:</strong> Domingo 9 de agosto</p>
+          <p><strong>- DÍA:</strong> Domingo 25 de julio de 2027</p>
           <p><strong>- LUGAR DE SALIDA Y LLEGADA:</strong> Centro Comercial Pinamar Norte</p>
           <p><strong>- HORARIO DE SALIDA:</strong> 10AM</p>
 
           <h4><mark className='mark'>KIDS</mark></h4>
-          <p><strong>- DÍA:</strong> Domingo 9 de agosto</p>
+          <p><strong>- DÍA:</strong> Domingo 25 de julio de 2027</p>
           <p><strong>- LUGAR DE SALIDA Y LLEGADA:</strong> Centro Comercial Pinamar Norte</p>
           <p><strong>- HORARIO DE SALIDA:</strong> 13HS aproximadamente</p>
 
@@ -164,7 +165,7 @@ function ElDesafioPinamar() {
           
             <h3>REMERAS</h3>
           <p>El talle de remeras está sujeto a stock. No hay posibilidad de cambio. Una vez se agota el talle, deberá seleccionar el siguiente disponible al inscribirse. Los talles de adultos van del XS al XXL. La de niños de 6 a 14.</p> 
-          <img src={RemeraDesafioPinamar} className='img' alt='Remera El Desafio Pinamar' />   
+         {/*  <img src={RemeraDesafioPinamar} className='img' alt='Remera El Desafio Pinamar' />   */} 
 
 
           <h3>DESCUENTO PARA TEAMS DE ENTRENAMIENTO</h3>
@@ -192,6 +193,8 @@ function ElDesafioPinamar() {
 
           
           <h3 id='inscripcion'>INSCRIPCIÓN ONLINE</h3>
+          <p><mark className='mark'><b>APERTURA 28 DE DICIEMBRE - 13HS</b></mark></p>   
+
           <p><b>DENTRO DE LA INSCRIPCIÓN ONLINE DEBERÁN FIRMAR VIRTUALMENTE EL DESLINDE DE RESPONSABILIDAD Y TAMBIÉN SUBIR EL APTO MÉDICO. NO ES OBLIGATORIO HACERLO AL MOMENTO DE INSCRIBIRSE, PUEDE REALIZARSE LUEGO, SIEMPRE Y CUANDO SEA ANTES DEL EVENTO. LO PUEDEN HACER INGRESANDO A SU INSCRIPCIÓN DENTRO DEL MAIL DE CONFIRMACIÓN DE EVENTOLS.</b></p>
 
           <p>Los pasos para inscribirse online son:</p>
@@ -205,8 +208,8 @@ function ElDesafioPinamar() {
 
             <div className='contenedorBoton'>
                 <div className='botonIntermedio'>
-                    <Link target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2026' className='enlaceBoton'>
-                    <Button variant="warning" size='lg' className='boton'>
+                    <Link style={{ pointerEvents: 'none' }} target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2026' className='enlaceBoton'>
+                    <Button disabled variant="warning" size='lg' className='boton'>
                         INSCRIBITE ACÁ
                     </Button>
                     </Link>
@@ -234,10 +237,10 @@ function ElDesafioPinamar() {
           </ul>
 
           <h3>COSTOS</h3>
-           <h4 style={{textAlign: "center"}}>ETAPA 1</h4> 
+          {/*  <h4 style={{textAlign: "center"}}>ETAPA 1</h4>  */}
          
-        {/*   <p style={{textAlign: "center"}}>(PRÓXIMAMENTE)</p> */}
-          <ul>
+         <p style={{textAlign: "center"}}>(PRÓXIMAMENTE)</p> 
+       {/*    <ul>
               <li><strong>25K: $108.000 a pagar el 50% al inscribirse ($54.000) por transferencia bancaria y el otro 50% ($54.000)</strong> en EFECTIVO al retirar el kit.</li>
               <li><strong>15K: $84.000 a pagar el 50% al inscribirse ($42.000) por transferencia bancaria y el otro 50% ($42.000)</strong> en EFECTIVO al retirar el kit.</li>
               <li><strong>10K: $76.000 a pagar el 50% al inscribirse ($38.000) por transferencia bancaria y el otro 50% ($38.000)</strong> en EFECTIVO al retirar el kit.</li>
@@ -245,7 +248,7 @@ function ElDesafioPinamar() {
 
           </ul>
           <p>Si tenés tu código de descuento por running team debés ponerlo cuando comenzás la inscripción (al seleccionar la distancia) y se hará el 10% de descuento sobre el total.</p>
-          <p>Cuando los cupos de la etapa se agoten cambiará el costo.</p>
+          <p>Cuando los cupos de la etapa se agoten cambiará el costo.</p> */}
 
 
           <h3>POLÍTICA DE PAGOS DE CUOTAS</h3>
@@ -253,8 +256,8 @@ function ElDesafioPinamar() {
 
           <div className='contenedorBoton'>
             <div className='botonIntermedio'>
-                <Link target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2026' className='enlaceBoton'>
-                <Button variant="warning" size='lg' className='boton'>
+                <Link style={{ pointerEvents: 'none' }} target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2026' className='enlaceBoton'>
+                <Button disabled variant="warning" size='lg' className='boton'>
                     INSCRIBITE ACÁ
                 </Button>
                 </Link>
@@ -266,16 +269,16 @@ function ElDesafioPinamar() {
           
           <h3>ACREDITACIÓN Y ENTREGA DE KITS</h3>
 
-          <h4><mark className='mark'>- VIERNES 07/08 de 16 a 20HS</mark></h4>
+          <h4><mark className='mark'>- VIERNES 23/07 de 16 a 20HS</mark></h4>
           <p>Hotel Garden Suites Pinamar (Av. Arquitecto Jorge Bunge 1544, Pinamar, Provincia de Buenos Aires)</p>
 
-          <h4><mark className='mark'>- SÁBADO 08/08 de 10 a 19HS</mark></h4>
+          <h4><mark className='mark'>- SÁBADO 24/07 de 10 a 19HS</mark></h4>
           <p>Hotel Garden Suites Pinamar (Av. Arquitecto Jorge Bunge 1544, Pinamar, Provincia de Buenos Aires)</p>
 
           <h5>¿CÓMO LLEGAR AL HOTEL GARDEN SUITES?</h5>
           <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d101847.56564779286!2d-56.6914625!3d-37.087584!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x959c9cde1503f251%3A0xd7c4ef04a7b95fc9!2sGarden%20Suites%20Pinamar%20Hotel%20Spa!5e0!3m2!1ses-419!2sar!4v1709009595214!5m2!1ses-419!2sar" width="600" height="450" loading='lazy' className='mapas' title='Mapa Hotel Garden Suites'></iframe>
           
-          <h4><mark className='mark'>- DOMINGO 09/08 de 08:00 a 9:30AM</mark></h4>
+          <h4><mark className='mark'>- DOMINGO 25/07 de 08:00 a 9:30AM</mark></h4>
           <p>Centro Comercial Pinamar Norte (Aquiles 4070, Pinamar, Provincia de Buenos Aires)</p>
 
           <h5>¿CÓMO LLEGAR AL CENTRO COMERCIAL PINAMAR NORTE?</h5>
@@ -326,13 +329,15 @@ function ElDesafioPinamar() {
 
           <h3>RECORRIDOS</h3>
           <p><b>Destildar la distancia que no se quiera ver</b></p>
+          <p>PRÓXIMAMENTE</p>
 
-          <iframe src="https://www.google.com/maps/d/embed?mid=1r5D5euOYMhnz3Wrp4DRC1RFhTGd0UDc&ehbc=2E312F" width="600" height="450" loading='lazy' className='mapas' title='Mapa Interactivo Desafio Pinamar'></iframe>
+
+        {/*   <iframe src="https://www.google.com/maps/d/embed?mid=1r5D5euOYMhnz3Wrp4DRC1RFhTGd0UDc&ehbc=2E312F" width="600" height="450" loading='lazy' className='mapas' title='Mapa Interactivo Desafio Pinamar'></iframe>
           
             <img src={recorrido10k} className='img' alt='Recorrido 10KM Desafio Pinamar' />
            <img src={recorrido15k} className='img' alt='Recorrido 15KM Desafio Pinamar' />
           <img src={recorrido25k} className='img' alt='Recorrido 25KM Desafio Pinamar' /> 
-          <img src={recorridoKids} className='img' alt='Recorrido Kids Desafio Pinamar' /> 
+          <img src={recorridoKids} className='img' alt='Recorrido Kids Desafio Pinamar' />  */}
           
          {/*  <h5>VER MAPA INTERACTIVO</h5>
           <iframe src="https://www.google.com/maps/d/embed?mid=1r5D5euOYMhnz3Wrp4DRC1RFhTGd0UDc&ehbc=2E312F" width="600" height="450" loading='lazy' className='mapas' title='Mapa Interactivo Desafio Pinamar'></iframe> */}
@@ -345,18 +350,18 @@ function ElDesafioPinamar() {
           
 
           <h3 id='cronograma'>CRONOGRAMA GENERAL DEL EVENTO</h3>
-         <h4><strong><mark className='mark'>VIERNES 07/08</mark></strong></h4>
+         <h4><strong><mark className='mark'>VIERNES 23/07</mark></strong></h4>
          <ul>
           <li><strong>16 a 20HS:</strong> Acreditación y entrega de kits en Garden Suites Pinamar.</li>
          </ul>
 
-         <h4><strong><mark className='mark'>SÁBADO 08/08</mark></strong></h4>
+         <h4><strong><mark className='mark'>SÁBADO 24/07</mark></strong></h4>
          <ul>
           <li><strong>10 a 19HS:</strong> Acreditación y entrega de kits en Garden Suites Pinamar.</li>
           <li><strong>18HS:</strong> Charla técnica.</li>
          </ul>
 
-         <h4><strong><mark className='mark'>DOMINGO 09/08</mark></strong></h4>
+         <h4><strong><mark className='mark'>DOMINGO 25/07</mark></strong></h4>
          <ul>
           <li><strong>8 a 9:30HS:</strong> Acreditación y entrega de kits en Centro Comercial Pinamar Norte.</li>
           <li><strong>10HS:</strong> Largadas 25K, 15K y 10K.</li>
@@ -367,8 +372,8 @@ function ElDesafioPinamar() {
 
          <div className='contenedorBoton'>
       <div className='botonIntermedio'>
-        <Link target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2026' className='enlaceBoton'>
-          <Button variant="warning" size='lg' className='boton' 
+        <Link style={{ pointerEvents: 'none' }} target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2026' className='enlaceBoton'>
+          <Button disabled variant="warning" size='lg' className='boton' 
           >
             INSCRIBITE ACÁ
           </Button>
@@ -515,8 +520,8 @@ function ElDesafioPinamar() {
 
           <div className='contenedorBoton'>
       <div className='botonIntermedio'>
-        <Link target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2026' className='enlaceBoton'>
-          <Button variant="warning" size='lg' className='boton' 
+        <Link style={{ pointerEvents: 'none' }} target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2026' className='enlaceBoton'>
+          <Button disabled variant="warning" size='lg' className='boton' 
           >
             INSCRIBITE ACÁ
           </Button>
