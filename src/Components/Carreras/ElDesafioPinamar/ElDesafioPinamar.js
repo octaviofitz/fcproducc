@@ -74,7 +74,7 @@ function ElDesafioPinamar() {
 
        {/*    <Button variant="warning" size='lg' className='boton'><Link to='/desafio-columbia/alojamientos'>Alojamientos</Link></Button>
           <Button variant="warning" size='lg' className='boton'><Link to='/desafio-columbia/resultados'>Resultados + FOTOS 2023</Link></Button> */}
-         {/*  <Button variant="warning" size='lg' className='boton' disabled><Link to='/desafio-columbia/fotos2022'>Fotos 2023</Link></Button> */}
+         {/*  <Button variant="warning" size='lg' className='boton'><Link to='/desafio-columbia/fotos2022'>Fotos 2023</Link></Button> */}
           </div>
 
           
@@ -208,8 +208,8 @@ function ElDesafioPinamar() {
 
             <div className='contenedorBoton'>
                 <div className='botonIntermedio'>
-                    <Link style={{ pointerEvents: 'none' }} target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2026' className='enlaceBoton'>
-                    <Button disabled variant="warning" size='lg' className='boton'>
+                    <Link  target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2027' className='enlaceBoton'>
+                    <Button variant="warning" size='lg' className='boton'>
                         INSCRIBITE ACÁ
                     </Button>
                     </Link>
@@ -237,18 +237,18 @@ function ElDesafioPinamar() {
           </ul>
 
           <h3>COSTOS</h3>
-          {/*  <h4 style={{textAlign: "center"}}>ETAPA 1</h4>  */}
+            <h4 style={{textAlign: "center"}}>¡PROMO FIN DE AÑO!</h4>  
          
-         <p style={{textAlign: "center"}}>(PRÓXIMAMENTE)</p> 
-       {/*    <ul>
-              <li><strong>25K: $108.000 a pagar el 50% al inscribirse ($54.000) por transferencia bancaria y el otro 50% ($54.000)</strong> en EFECTIVO al retirar el kit.</li>
-              <li><strong>15K: $84.000 a pagar el 50% al inscribirse ($42.000) por transferencia bancaria y el otro 50% ($42.000)</strong> en EFECTIVO al retirar el kit.</li>
-              <li><strong>10K: $76.000 a pagar el 50% al inscribirse ($38.000) por transferencia bancaria y el otro 50% ($38.000)</strong> en EFECTIVO al retirar el kit.</li>
-              <li><strong>KIDS: $25.000</strong> pago total al inscribirse, por transferencia bancaria.</li>
+         {/* <p style={{textAlign: "center"}}>(PRÓXIMAMENTE)</p>  */}
+           <ul>
+              <li><strong>25K: $141.000</strong> a pagar en <strong>tres cuotas por transferencia bancaria</strong>. Una al inscribirse ($47.000), la otra a los 30 días ($47.000) y la tercera a los 60 días ($47.000).</li>
+              <li><strong>15K: $108.000</strong> a pagar en <strong>tres cuotas por transferencia bancaria</strong>. Una al inscribirse ($36.000), la otra a los 30 días ($36.000) y la tercera a los 60 días ($36.000).</li>
+              <li><strong>10K: $99.000</strong> a pagar en <strong>tres cuotas por transferencia bancaria</strong>. Una al inscribirse ($33.000), la otra a los 30 días ($33.000) y la tercera a los 60 días ($33.000).</li>
+              <li><strong>KIDS: $20.000 pago total</strong> al inscribirse <strong>por transferencia bancaria</strong>.</li>
 
           </ul>
           <p>Si tenés tu código de descuento por running team debés ponerlo cuando comenzás la inscripción (al seleccionar la distancia) y se hará el 10% de descuento sobre el total.</p>
-          <p>Cuando los cupos de la etapa se agoten cambiará el costo.</p> */}
+          <p>Cuando los cupos de la etapa se agoten cambiará el costo.</p> 
 
 
           <h3>POLÍTICA DE PAGOS DE CUOTAS</h3>
@@ -256,8 +256,8 @@ function ElDesafioPinamar() {
 
           <div className='contenedorBoton'>
             <div className='botonIntermedio'>
-                <Link style={{ pointerEvents: 'none' }} target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2026' className='enlaceBoton'>
-                <Button disabled variant="warning" size='lg' className='boton'>
+                <Link  target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2027' className='enlaceBoton'>
+                <Button variant="warning" size='lg' className='boton'>
                     INSCRIBITE ACÁ
                 </Button>
                 </Link>
@@ -297,7 +297,7 @@ function ElDesafioPinamar() {
               <li>APTO MÉDICO.</li>
                <div className='contenedorBoton'>
                   <div className='botonIntermedio'>
-                      <Button variant="warning" size='lg' className='boton' disabled><Link target='_blank' rel="noopener noreferrer"  to={AptoMedico}  download='Apto médico'>DESCARGAR APTO MÉDICO</Link></Button>
+                      <Button variant="warning" size='lg' className='boton'><Link target='_blank' rel="noopener noreferrer"  to={AptoMedico}  download='Apto médico'>DESCARGAR APTO MÉDICO</Link></Button>
                       </div>
                           </div> 
               <li>DESLINDE DE RESPONSABILIDAD (SOLICITAR POR MAIL INFO@FCPRODUCCIONES.COM.AR)</li>
@@ -305,7 +305,7 @@ function ElDesafioPinamar() {
               <li>AUTORIZACIÓN MENOR DE EDAD. En caso de ser necesario (SOLICITAR POR MAIL INFO@FCPRODUCCIONES.COM.AR)</li>
               
               <div className='contenedorBoton'>
-          <Button variant="warning" size='lg' className='boton' disabled><Link target='_blank' rel="noopener noreferrer" to={AutMenores} download='Autorización menores'>DESCARGAR AUTORIZACIÓN</Link></Button>
+          <Button variant="warning" size='lg' className='boton'><Link target='_blank' rel="noopener noreferrer" to={AutMenores} download='Autorización menores'>DESCARGAR AUTORIZACIÓN</Link></Button>
               </div> 
 
           </ol> */}
@@ -372,8 +372,8 @@ function ElDesafioPinamar() {
 
          <div className='contenedorBoton'>
       <div className='botonIntermedio'>
-        <Link style={{ pointerEvents: 'none' }} target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2026' className='enlaceBoton'>
-          <Button disabled variant="warning" size='lg' className='boton' 
+        <Link  target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2027' className='enlaceBoton'>
+          <Button variant="warning" size='lg' className='boton' 
           >
             INSCRIBITE ACÁ
           </Button>
@@ -520,8 +520,8 @@ function ElDesafioPinamar() {
 
           <div className='contenedorBoton'>
       <div className='botonIntermedio'>
-        <Link style={{ pointerEvents: 'none' }} target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2026' className='enlaceBoton'>
-          <Button disabled variant="warning" size='lg' className='boton' 
+        <Link  target='_blank' rel="noopener noreferrer" to='https://eventols.com/p/el-desafio-pinamar-2027' className='enlaceBoton'>
+          <Button variant="warning" size='lg' className='boton' 
           >
             INSCRIBITE ACÁ
           </Button>
